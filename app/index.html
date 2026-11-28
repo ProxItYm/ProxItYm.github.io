@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>3cUE Web</title>
+  <meta name="description" content="3cUE on any device: instant answers, private search and your shortlist, in the browser you already have." />
+  <meta name="theme-color" content="#0a0a0b" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="3cUE" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="../assets/icon.png" />
+  <link rel="icon" href="../assets/icon-64.png" type="image/png" />
+  <link rel="stylesheet" href="web.css" />
+</head>
+<body data-theme="obsidian" data-accent="mono">
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="brand" href="../" title="3cUE Browser">
+      <span class="tile"><img src="../assets/lion.png" alt="" /></span>
+      <img class="word" src="../assets/wordmark.png" alt="3cUE" />
+    </a>
+    <span class="spacer"></span>
+    <button class="chip" id="themeBtn" title="Change theme">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.6"/><path d="M10 3.4v13.2"/></svg>
+      <span id="themeName">Obsidian</span>
+    </button>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div class="clock" id="clock">--:--</div>
+      <div class="date" id="date">Loading</div>
+    </div>
+
+    <form class="omni" id="omniForm" autocomplete="off">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.2"/><path d="M13 13l3.2 3.2"/></svg>
+      <input id="q" type="search" enterkeyhint="go" spellcheck="false"
+             placeholder="Ask anything or search" aria-label="Ask anything or search" />
+      <button type="submit" class="go" aria-label="Go">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.2 10h11.2M10.6 5.2L15.4 10l-4.8 4.8"/></svg>
+      </button>
+    </form>
+
+    <section class="chips" id="chips">
+      <button class="chip" data-q="What can this browser do?">What is 3cUE?</button>
+      <button class="chip" data-q="Summarise today's biggest technology stories">Tech news</button>
+      <button class="chip" data-q="Explain how a black hole forms, simply">Black holes</button>
+      <button class="chip" data-q="Give me three ideas for a rainy afternoon">Rainy day</button>
+    </section>
+
+    <section class="answer" id="answer" hidden>
+      <div class="a-head">
+        <span class="badge">3cUE AI</span>
+        <span class="note" id="aNote"></span>
+        <span class="spacer"></span>
+        <button class="mini" id="aCopy" hidden>Copy</button>
+        <button class="mini" id="aStop" hidden>Stop</button>
+      </div>
+      <div class="a-body" id="aBody"></div>
+      <div class="a-foot" id="aFoot"></div>
+    </section>
+
+    <section class="results" id="results" hidden>
+      <div class="r-label">From the web</div>
+      <div id="rList"></div>
+    </section>
+
+    <section class="links-block">
+      <div class="r-label">Your shortlist</div>
+      <div class="links" id="links"></div>
+      <button class="add" id="addLink">+ Add a site</button>
+    </section>
+
+    <section class="fine">
+      <h2>This is 3cUE Web</h2>
+      <p>The full browser — shields, extensions, the download manager, importing bookmarks and
+        passwords from Chrome or Edge — is a Windows app. This page is the part that works
+        anywhere: instant answers, private search, your shortlist and your theme, installed on
+        your home screen like a real app.</p>
+      <p>Nothing you type here is stored on a server. Your theme, shortlist and cache live in this
+        browser's local storage.</p>
+      <p><a class="cta" href="../#download">Get the Windows app</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>3cUE Web</span>
+    <span class="spacer"></span>
+    <a href="https://github.com/ProxItYm/3cue-browser-site" target="_blank" rel="noopener">Source</a>
+  </footer>
+
+  <script src="web.js"></script>
+</body>
+</html>
