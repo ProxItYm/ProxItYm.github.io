@@ -2,7 +2,7 @@
 
 **Live site:** <https://proxitym.github.io/>
 
-The download page for **3cUE Browser 1.4.1** — a private, dark-white desktop browser
+The download page for **3cUE Browser 1.4.2** — a private, dark-white desktop browser
 built on Chromium with ad/tracker blocking, safety shields, built-in 3cUE Search,
 unpacked extensions and a fully animated interface.
 
@@ -10,13 +10,13 @@ unpacked extensions and a fully animated interface.
 
 ## Downloads
 
-The installers are attached to the [v1.4.1 release](https://github.com/ProxItYm/3cue-browser-site/releases/tag/v1.4.1)
+The installers are attached to the [v1.4.2 release](https://github.com/ProxItYm/3cue-browser-site/releases/tag/v1.4.2)
 because GitHub blocks files over 100 MB in a repository:
 
 | Build | File | Size |
 |---|---|---|
-| Windows installer | `3cUE-Browser-Setup-1.4.1.exe` | 116.7 MB |
-| Portable | `3cUE-Browser-1.4.1-portable.exe` | 106.2 MB |
+| Windows installer | `3cUE-Browser-Setup-1.4.2.exe` | 116.7 MB |
+| Portable | `3cUE-Browser-1.4.2-portable.exe` | 106.2 MB |
 
 SHA-256 checksums are on the site and in `downloads/SHA256SUMS.txt`.
 
@@ -27,7 +27,7 @@ SHA-256 checksums are on the site and in `downloads/SHA256SUMS.txt`.
 - Feature grid, shields, 3cUE Search, safety, extensions and privacy sections
 - Auto-playing five-scene cutscene with play/pause and progress
 - Download cards with real file sizes, requirements and checksums
-- Install steps, changelog 1.0.0 → 1.4.1, keyboard shortcuts, FAQ, footer
+- Install steps, changelog 1.0.0 → 1.4.2, keyboard shortcuts, FAQ, footer
 - Responsive layout, reduced-motion support, 3D tilt, scroll reveals and progress bar
 
 ## Preview locally
@@ -55,6 +55,12 @@ relative, and the only absolute URLs are the release download links.
 3. Update version text, sizes and checksums in `index.html`.
 4. Refresh `downloads/SHA256SUMS.txt`.
 5. Add a changelog entry and push.
+
+## Default browser
+
+Settings → Default browser → Choose in Windows registers 3cUE for http, https and
+HTML files and opens Windows Default apps. Links passed by other applications open in a
+tab; the app appears as “3cUE Browser” in the Windows list.
 
 ## Notes
 
