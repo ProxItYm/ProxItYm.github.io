@@ -1,0 +1,64 @@
+# 3cUE Browser — website
+
+**Live site:** <https://proxitym.github.io/>
+
+The download page for **3cUE Browser 1.3.1** — a private, dark-white desktop browser
+built on Chromium with ad/tracker blocking, safety shields, built-in 3cUE Search,
+unpacked extensions and a fully animated interface.
+
+![3cUE](assets/lockup.png)
+
+## Downloads
+
+The installers are attached to the [v1.3.1 release](https://github.com/ProxItYm/3cue-browser-site/releases/tag/v1.3.1)
+because GitHub blocks files over 100 MB in a repository:
+
+| Build | File | Size |
+|---|---|---|
+| Windows installer | `3cUE-Browser-Setup-1.3.1.exe` | 116.7 MB |
+| Portable | `3cUE-Browser-1.3.1-portable.exe` | 106.2 MB |
+
+SHA-256 checksums are on the site and in `downloads/SHA256SUMS.txt`.
+
+## What is on the site
+
+- Intro cutscene (once per session; `?intro=0` skips it)
+- Hero with browser mock, constellation canvas, aurora, animated stats
+- Feature grid, shields, 3cUE Search, safety, extensions and privacy sections
+- Auto-playing five-scene cutscene with play/pause and progress
+- Download cards with real file sizes, requirements and checksums
+- Install steps, changelog 1.0.0 → 1.3.1, keyboard shortcuts, FAQ, footer
+- Responsive layout, reduced-motion support, 3D tilt, scroll reveals and progress bar
+
+## Preview locally
+
+```
+python -m http.server 8099
+```
+
+Open <http://localhost:8099>.
+
+## Deploy
+
+GitHub Pages serves the `main` branch root. Any push to `main` republishes the site.
+No build step, no dependencies.
+
+To use another host, upload the repository contents as-is — all internal links are
+relative, and the only absolute URLs are the release download links.
+
+## Updating for a new release
+
+1. Create a GitHub release (for example `v1.4.0`) and upload the new setup + portable
+   binaries with URL-safe names.
+2. Update the release URL version segment in `index.html` (search for
+   `releases/download`).
+3. Update version text, sizes and checksums in `index.html`.
+4. Refresh `downloads/SHA256SUMS.txt`.
+5. Add a changelog entry and push.
+
+## Notes
+
+- `prefers-reduced-motion` disables the intro, auto-playing cutscene, starfields and
+  reveal animations.
+- The profile for the browser itself lives at `%APPDATA%\3cUE`, not in this repo.
+- Chromium is a Google project; 3cUE is an independent project.

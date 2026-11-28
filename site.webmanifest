@@ -1,0 +1,13 @@
+﻿{
+  "name": "3cUE Browser",
+  "short_name": "3cUE",
+  "description": "Private, dark-white desktop browser on Chromium.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#0a0a0b",
+  "icons": [
+    { "src": "assets/icon-64.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
