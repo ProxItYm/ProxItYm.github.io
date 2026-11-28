@@ -75,11 +75,6 @@ Press **Ctrl+Shift+A**, click the sparkle in the toolbar, or pick “3cUE AI” 
 The panel streams an answer, can read the page you are on, and remembers the thread until
 you start a new chat. Every search answers instantly from the results, then the model refines the answer as it streams. Repeat questions come from a ten-minute cache. Settings → 3cUE AI accepts any OpenAI-compatible key for unlimited speed.
 
-## 3cUE Web (any device)
-
-`/app/` is the web build: instant answers, private search, shortlist, themes. It is a PWA —
-open it on an iPad in Safari and use Share → Add to Home Screen. The desktop browser stays a
-Windows app; this is the part that travels.
 
 ## Notes
 
