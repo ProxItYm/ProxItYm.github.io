@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page not found — 3cUE Browser</title>
+  <meta name="robots" content="noindex" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(700px 380px at 50% 0%, rgba(255, 255, 255, 0.06), transparent 65%),
+        #0a0a0b;
+      color: #f6f6f8;
+      font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+      text-align: center;
+      padding: 32px;
+    }
+    .box { max-width: 420px; }
+    .mark {
+      width: 76px;
+      height: 76px;
+      border-radius: 20px;
+      background: #fff;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 22px;
+      overflow: hidden;
+      box-shadow: 0 0 70px rgba(255, 255, 255, 0.16);
+    }
+    .mark img { width: 62px; height: 62px; }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 64px;
+      letter-spacing: -3px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    p { margin: 0 0 22px; font-size: 14px; color: #a3a3ae; line-height: 1.6; }
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 42px;
+      padding: 0 20px;
+      border-radius: 10px;
+      background: #fff;
+      color: #08080a;
+      font-size: 13.5px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    small { display: block; margin-top: 18px; font-size: 11px; color: #6b6b76; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="mark"><img src="/assets/icon.png" alt="" /></div>
+    <h1>404</h1>
+    <p>That address is not on this site. Taking you to 3cUE Browser.</p>
+    <a href="/">Open 3cUE Browser</a>
+    <small>If nothing happens, use the button above.</small>
+  </div>
+  <script>
+    setTimeout(function () {
+      location.replace('https://proxitym.github.io/');
+    }, 1600);
+  </script>
+</body>
+</html>
