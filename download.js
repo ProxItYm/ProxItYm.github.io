@@ -131,6 +131,6 @@
   }
 
   setState(detect());
-  wireDownload('btnInstaller', 'statusInstaller', '3cUE-Browser-Setup-1.9.4.exe', '116.8 MB');
-  wireDownload('btnPortable', 'statusPortable', '3cUE-Browser-1.9.4-portable.exe', '106.3 MB');
+  wireDownload('btnInstaller', 'statusInstaller', '3cUE-Browser-Setup-1.9.5.exe', '116.8 MB');
+  wireDownload('btnPortable', 'statusPortable', '3cUE-Browser-1.9.5-portable.exe', '106.3 MB');
 })();
