@@ -194,3 +194,35 @@ kbd {
 @media (prefers-reduced-motion: reduce) {
   .platform, .dl-card { animation: none; }
 }
+
+/* per-platform table */
+.dl-platforms { margin-bottom: 26px; }
+.dl-platforms > h2 { font-size: 18px; letter-spacing: -0.5px; margin: 0 0 14px; }
+.pf-table {
+  border: 1px solid #22222a;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #101014;
+}
+.pf-row { padding: 14px 16px; border-bottom: 1px solid #1b1b22; }
+.pf-row:last-child { border-bottom: 0; }
+.pf-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  flex-wrap: wrap;
+}
+.pf-state {
+  font-size: 10px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 650;
+}
+.pf-state.ok { background: rgba(67, 209, 124, 0.14); color: #43d17c; }
+.pf-state.no { background: rgba(240, 180, 41, 0.14); color: #f0b429; }
+.pf-row p { margin: 0; font-size: 12.5px; line-height: 1.6; color: #a3a3ae; }
